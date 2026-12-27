@@ -11,7 +11,7 @@ To Check that the main modules of the assessment application works as expected.
 ## 3. Scope
 - **Registration:** Signup and error message
 - **Login:** Login, Logout and error message
-- **Products:** List, Search, Filter, Category, Product details
+- **Products:** List, Search, Category, Product details
 - **Carts:** Add to Cart, Remove from cart, Quantity changes
 - **Checkout:** Checkout form, input validation, Order confirmation
 
