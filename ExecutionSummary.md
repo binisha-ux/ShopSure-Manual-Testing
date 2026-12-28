@@ -5,14 +5,14 @@
 **Environment:** Windows, Google Chrome, Desktop 159.0.8154.113
 
 ## Test Case Results
-**Total:** 
-**Executed:**
-**Passed:**
-**Failed:**
+- **Total:** 
+- **Executed:**
+- **Passed:**
+- **Failed:**
 
 ## Defects
 | Severity | Count | Bug Id |
-| - - - | - - - | - - - |
+|---|---|---|
 | Critical | 2 | bug | 
 | High | 0 | bug |
 | Medium | 0 | bug |
