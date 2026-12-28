@@ -1,8 +1,8 @@
 # Test Execution Summary
 
-**Tester:** Binisha Guragain
-**Test Type:** Manual Test
-**Environment:** Windows, Google Chrome, Desktop 159.0.8154.113
+- **Tester:** Binisha Guragain
+- **Test Type:** Manual Test
+- **Environment:** Windows, Google Chrome, Desktop 159.0.8154.113
 
 ## Test Case Results
 - **Total:** 67 
