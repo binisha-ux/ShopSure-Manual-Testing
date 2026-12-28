@@ -20,7 +20,7 @@ To Check that the main modules of the assessment application works as expected.
 - **Positive, Negative, Boundary scenario**
 - **Basic responsive checks on available screen sizes**
 - **Each result will be recorded in a spreadsheet, with screenshots for failures**
-- **Each Bugs will be reported in jira, with screenshots of bugs.**
+- **Each Bugs will be reported in excel, with screenshots of bugs.**
 
 ## 5. Test  Environment
 - **Browser: Google Chrome**
