@@ -27,6 +27,7 @@ Google Chrome, Microsoft Excel, Github
 ├── Test_Scenario_Automationexercise.xlsx
 ├── TestCase - AutomationExercise.xlsx
 ├── BugReport_AutomationExercise.xlsx
+├──Bug_Images
 └── ExecutionSummary.md
 ```
 ## Test Environment
