@@ -1,8 +1,8 @@
 # ShopSure-Manual-Testing
 
 ## Author
-**Name:** Binisha Guragain
-**Internship Specialization:** Quality Assurance
+- **Name:** Binisha Guragain
+- **Internship Specialization:** Quality Assurance
 
 ## Test Area Covered
 - **Registration**
